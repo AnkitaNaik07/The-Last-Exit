@@ -34,3 +34,5 @@ java Main
 - Each challenge gives you 60 seconds.
 - Use **GET A HINT** to reveal a clue immediately.
 - The final code puzzle has its own 90-second timer.
+# The-Last-Exit
+Java Swing-based Escape Room Game with interactive puzzles and animations.
